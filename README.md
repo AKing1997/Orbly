@@ -13,6 +13,18 @@ Developer Competition 2026 (Entertainment, New Experience). All sound is
 synthesized live with the Web Audio API: there are no samples and no
 third-party music.
 
+![orbs thrown at the walls of a living room, each one playing as the beam passes](docs/screenshots/01-walls.jpg)
+
+- **Play it:** <https://aking1997.github.io/Orbly/>, in the Meta Quest browser.
+- **No headset?** <https://aking1997.github.io/Orbly/?demo=1> plays a
+  self-running two-minute film, with sound.
+- **Watch it:** [demo video](https://vimeo.com/1247520559), recorded in the
+  IWER emulator. [Devpost entry](https://devpost.com/software/orbly).
+
+orbly was built and tested in the IWER emulator, with simulated hands and a
+simulated room. It has not yet run on a physical headset. The checklist for that
+is in [docs/quest-testing.md](docs/quest-testing.md).
+
 ## How the music works
 
 | Where you place an orb | What it changes                                    |
@@ -105,7 +117,8 @@ npm run build
 
 ## Try it on a Quest
 
-Open the deployed HTTPS URL in the Meta Quest browser and press **Enter orbly**.
+Open <https://aking1997.github.io/Orbly/> in the Meta Quest browser and press
+**Enter orbly**.
 WebXR needs HTTPS, so for a development build use the network URL printed by
 `npx @iwsdk/cli dev status` and accept the local certificate warning.
 

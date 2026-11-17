@@ -1,0 +1,73 @@
+1
+00:00:01,000 --> 00:00:06,500
+orbly: throw light at your room and hear it sing
+
+2
+00:00:06,500 --> 00:00:12,500
+Seated, hands only, every sound synthesized live
+Recorded in the IWER emulator with simulated hands
+
+3
+00:00:13,000 --> 00:00:20,500
+Pinch the air and an orb of light appears
+
+4
+00:00:20,500 --> 00:00:25,500
+A beam sweeps around you and each orb plays as it passes
+
+5
+00:00:25,500 --> 00:00:30,500
+Height sets the note, always on a pentatonic scale
+
+6
+00:00:31,000 --> 00:00:35,500
+Lift an orb and its note rises
+
+7
+00:00:36,000 --> 00:00:41,000
+Flick your wrist: the orb flies and sticks where it lands
+
+8
+00:00:41,000 --> 00:00:47,000
+Walls ring like bells. The floor is a soft drum.
+
+9
+00:00:48,500 --> 00:00:53,000
+Palm up: the menu opens on your hand
+
+10
+00:00:53,000 --> 00:00:57,500
+Tempo, undo, moods: press with a fingertip
+
+11
+00:00:58,500 --> 00:01:04,500
+A few minutes later…
+
+12
+00:01:07,500 --> 00:01:14,500
+Lower your hands and the house lights fall
+
+13
+00:01:14,500 --> 00:01:21,000
+orbly plays your song back, with chords and a pulse around it
+
+14
+00:01:21,500 --> 00:01:28,000
+Each mood brings its own scale and color
+
+15
+00:01:35,500 --> 00:01:39,500
+Raise a hand and the song is yours again
+
+16
+00:01:39,500 --> 00:01:46,500
+Or swap your room for the stars
+
+17
+00:01:48,000 --> 00:01:56,000
+Your room remembers: come back tomorrow and your song is still on your walls
+
+18
+00:01:57,000 --> 00:02:02,500
+orbly · aking1997.github.io/Orbly
+Built with the Immersive Web SDK

@@ -1,10 +1,11 @@
 # Devpost draft
 
-Replace the bracketed notes after testing on a headset.
+This is the text submitted to Devpost. If orbly runs on a Quest, rewrite the
+first sentence of Challenges.
 
 **Tagline (140 characters max):** Throw light at your room and hear it sing. Every wall, table and sofa plays a different instrument, so every room is a different band.
 
-**Target launch date:** [Your date. Spring 2027, alongside Meta VR Glasses, would be a natural fit.]
+**Target launch date:** Spring 2027
 
 ## Description
 
@@ -51,7 +52,7 @@ simulated hands and rooms.
 
 ### Challenges
 
-I built orbly without a headset. [Update once tested on device.] The IWER
+I built orbly without a headset; it has not yet run on one. The IWER
 emulator provided scripted, anatomically shaped hands and a detected room, so
 gestures were tested end to end.
 
